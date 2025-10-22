@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mundo Motor - Showroom</title>
+    
+    <!-- Carrega o Tailwind CSS para estilização --><script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Carrega a fonte Inter do Google Fonts --><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F8FAFC; /* Branco muito suave para o corpo */
+            color: #333333; /* Texto principal mais escuro */
+        }
+        .text-primary-red { color: #E63946; } /* Vermelho principal */
+        .bg-primary-red { background-color: #E63946; }
+        .hover\:bg-primary-red-dark:hover { background-color: #D62C38; } /* Um pouco mais escuro ao hover */
+        
+        .text-secondary-green { color: #2A9D8F; } /* Verde secundário */
+        .bg-secondary-green { background-color: #2A9D8F; }
+
+        /* Estilos para o Dark Mode (ajuste conforme necessário para a paleta) */
+        .dark .bg-gray-900 { background-color: #1a1a1a; } /* Fundo Dark Mode */
+        .dark .text-gray-100 { color: #F8FAFC; } /* Texto Dark Mode */
+        .dark .bg-gray-800 { background-color: #262626; } /* Elementos Dark Mode */
+        .dark .border-gray-700 { border-color: #4a4a4a; }
+
+        /* Estilos para Animação */
+        #animation-container span {
+            position: absolute;
+            top: -50px; /* Começa fora da tela */
+            animation: fall linear forwards;
+            pointer-events: none; /* Não bloquear cliques */
+        }
+
+        @keyframes fall {
+            to {
+                transform: translateY(105vh);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-100 dark:bg-gray-900 min-h-screen text-gray-900 dark:text-gray-100">
+
+    <!-- Fundo animado de ferramentas -->
+    <div id="animation-container" class="fixed top-0 left-0 w-full h-full z-0 overflow-hidden" aria-hidden="true"></div>
+
+    <!-- Header -->
+    <header class="bg-white dark:bg-gray-800 shadow-md sticky top-0 z-20"> <!-- Z-index aumentado para 20 -->
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-4xl font-extrabold text-primary-red">
+                Mundo Motor
+            </h1>
+            <!-- Você pode adicionar links de navegação aqui se quiser --><!-- <div>
+            </div> -->
+        </nav>
+    </header>
+
+    <!-- Conteúdo Principal -->
+    <main class="container mx-auto px-6 py-16 relative z-10"> <!-- Adicionado relative z-10 -->
+        <h2 class="text-5xl font-extrabold text-center mb-16 leading-tight text-primary-red">
+            Nosso Showroom Exclusivo
+            <span class="block text-xl font-medium text-gray-600 dark:text-gray-300 mt-2">Veículos que despertam paixão</span>
+        </h2>
+
+        <!-- Grid de Veículos --><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+            
+            <!-- Card 1: Ferrari SF90 --><div class="bg-white dark:bg-gray-800 rounded-3xl shadow-xl overflow-hidden transition-all duration-300 hover:shadow-2xl hover:scale-105">
+                <img src="https://live.staticflickr.com/65535/53080399147_98eb19ec47_o.jpg" 
+                     alt="Ferrari SF90 Stradale" 
+                     class="w-full h-64 object-cover"
+                     onerror="this.src='https://placehold.co/600x400/E63946/FFFFFF?text=Ferrari+SF90+Stradale'">
+                <div class="p-8">
+                    <h3 class="text-3xl font-bold mb-3 text-primary-red">Ferrari SF90 Stradale</h3>
+                    <p class="text-gray-700 dark:text-gray-300 mb-6 text-lg">
+                        O auge da performance híbrida. Potência e design italianos inigualáveis.
+                    </p>
+                    <a href="#" class="inline-block bg-primary-red hover:bg-primary-red-dark text-white font-bold py-3 px-7 rounded-full transition duration-300 text-lg">
+                        Ver Detalhes
+                    </a>
+                </div>
+            </div>
+
+            <!-- Card 2: Moto Esportiva --><div class="bg-white dark:bg-gray-800 rounded-3xl shadow-xl overflow-hidden transition-all duration-300 hover:shadow-2xl hover:scale-105">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Panigale_V4_(255160039).jpeg" 
+                     alt="Ducati Panigale V4" 
+                     class="w-full h-64 object-cover"
+                     onerror="this.src='https://placehold.co/600x400/2A9D8F/FFFFFF?text=Ducati+Panigale+V4'">
+                <div class="p-8">
+                    <h3 class="text-3xl font-bold mb-3 text-secondary-green">Ducati Panigale V4</h3>
+                    <p class="text-gray-700 dark:text-gray-300 mb-6 text-lg">
+                        Supere todos os limites com esta máquina italiana. Pronta para a pista.
+                    </p>
+                    <a href="#" class="inline-block bg-secondary-green hover:bg-emerald-700 text-white font-bold py-3 px-7 rounded-full transition duration-300 text-lg">
+                        Ver Detalhes
+                    </a>
+                </div>
+            </div>
+
+            <!-- Card 3: Ferrari 488 GTB --><div class="bg-white dark:bg-gray-800 rounded-3xl shadow-xl overflow-hidden transition-all duration-300 hover:shadow-2xl hover:scale-105">
+                <img src="https://www.hdcarwallpapers.com/walls/2015_ferrari_488_gtb-wide.jpg" 
+                     alt="Ferrari 488 GTB" 
+                     class="w-full h-64 object-cover"
+                     onerror="this.src='https://placehold.co/600x400/cccccc/333333?text=Imagem+Indisponível'">
+                <div class="p-8">
+                    <h3 class="text-3xl font-bold mb-3 text-primary-red">Ferrari 488 GTB</h3>
+                    <p class="text-gray-700 dark:text-gray-300 mb-6 text-lg">
+                        A sucessora da 458 Italia. Performance V8 Biturbo no seu melhor.
+                    </p>
+                    <button onclick="openModal('modal-488')" class="inline-block bg-primary-red hover:bg-primary-red-dark text-white font-bold py-3 px-7 rounded-full transition duration-300 text-lg">
+                        Ver Ficha Técnica
+                    </button>
+                </div>
+            </div>
+
+            <!-- Card 4: Moto Esportiva Preta --><div class="bg-white dark:bg-gray-800 rounded-3xl shadow-xl overflow-hidden transition-all duration-300 hover:shadow-2xl hover:scale-105">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/e/e4/Ducati_Diavel_Carbon_%281%29.jpg" 
+                     alt="Ducati Diavel Carbon" 
+                     class="w-full h-64 object-cover"
+                     onerror="this.src='https://placehold.co/600x400/000000/FFFFFF?text=Ducati+Diavel'">
+                <div class="p-8">
+                    <h3 class="text-3xl font-bold mb-3 text-secondary-green">Ducati Diavel Carbon</h3>
+                    <p class="text-gray-700 dark:text-gray-300 mb-6 text-lg">
+                        Design "muscle" agressivo com acabamento em carbono. Domine a estrada.
+                    </p>
+                    <a href="#" class="inline-block bg-secondary-green hover:bg-emerald-700 text-white font-bold py-3 px-7 rounded-full transition duration-300 text-lg">
+                        Ver Detalhes
+                    </a>
+                </div>
+        </div> <!-- Fim do Grid -->
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-center p-12 mt-16 bg-white dark:bg-gray-800 shadow-inner rounded-t-3xl relative z-10"> <!-- Adicionado relative z-10 -->
+        <p class="text-gray-600 dark:text-gray-400 text-base">
+            &copy; 2025 Mundo Motor. Todos os direitos reservados.
+        </p>
+        <div class="mt-4">
+            <!-- Ícones de redes sociais ou links adicionais aqui --><a href="#" class="text-gray-500 hover:text-primary-red mx-2">Facebook</a>
+            <a href="#" class="text-gray-500 hover:text-primary-red mx-2">Instagram</a>
+        </div>
+    </footer>
+
+    <!-- Modal Ferrari 488 GTB --><div id="modal-488" class="fixed inset-0 bg-black bg-opacity-75 flex items-center justify-center p-4 z-50 hidden" onclick="event.target === this && closeModal('modal-488')">
+        <div class="bg-white dark:bg-gray-800 rounded-3xl shadow-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto">
+            <!-- Header do Modal --><div class="flex justify-between items-center p-6 border-b dark:border-gray-700">
+                <h3 class="text-2xl font-bold text-primary-red">Ferrari 488 GTB</h3>
+                <button onclick="closeModal('modal-488')" class="text-gray-500 hover:text-primary-red text-3xl font-light">&times;</button>
+            </div>
+            
+            <!-- Corpo do Modal (Ficha Técnica) --><div class="p-8">
+                <h4 class="text-xl font-bold mb-6 text-secondary-green">Ficha Técnica Principal</h4>
+                <ul class="space-y-4 text-lg">
+                    <li class="flex justify-between items-center border-b pb-2 dark:border-gray-700">
+                        <span class="font-semibold text-gray-700 dark:text-gray-300">Motor:</span>
+                        <span class="font-medium text-right">V8 - 90° Biturbo</span>
+                    </li>
+                    <li class="flex justify-between items-center border-b pb-2 dark:border-gray-700">
+                        <span class="font-semibold text-gray-700 dark:text-gray-300">Cilindrada:</span>
+                        <span class="font-medium text-right">3902 cm³</span>
+                    </li>
+                    <li class="flex justify-between items-center border-b pb-2 dark:border-gray-700">
+                        <span class="font-semibold text-gray-700 dark:text-gray-300">Potência Máxima:</span>
+                        <span class="font-medium text-right">670 cv @ 8000 rpm</span>
+                    </li>
+                    <li class="flex justify-between items-center border-b pb-2 dark:border-gray-700">
+                        <span class="font-semibold text-gray-700 dark:text-gray-300">Torque Máximo:</span>
+                        <span class="font-medium text-right">760 Nm @ 3000 rpm</span>
+                    </li>
+                    <li class="flex justify-between items-center border-b pb-2 dark:border-gray-700">
+                        <span class="font-semibold text-gray-700 dark:text-gray-300">Velocidade Máxima:</span>
+                        <span class="font-medium text-right">&gt; 330 km/h</span>
+                    </li>
+                    <li class="flex justify-between items-center border-b pb-2 dark:border-gray-700">
+                        <span class="font-semibold text-gray-700 dark:text-gray-300">Aceleração (0-100 km/h):</span>
+                        <span class="font-medium text-right">3.0 s</span>
+                    </li>
+                    <li class="flex justify-between items-center border-b pb-2 dark:border-gray-700">
+                        <span class="font-semibold text-gray-700 dark:text-gray-300">Peso Seco:</span>
+                        <span class="font-medium text-right">1370 kg</span>
+                    </li>
+                    <li class="flex justify-between items-center pb-2">
+                        <span class="font-semibold text-gray-700 dark:text-gray-300">Porta-malas:</span>
+                        <span class="font-medium text-right">230 L</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Footer do Modal --><div class="p-6 text-right border-t dark:border-gray-700 bg-gray-50 dark:bg-gray-900 rounded-b-3xl">
+                 <button onclick="closeModal('modal-488')" class="inline-block bg-gray-600 hover:bg-gray-700 text-white font-bold py-2 px-5 rounded-full transition duration-300">
+                    Fechar
+                </button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- JavaScript para controlar o Modal --><script>
+        function openModal(modalId) {
+            const modal = document.getElementById(modalId);
+            if (modal) {
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+            }
+        }
+
+        function closeModal(modalId) {
+            const modal = document.getElementById(modalId);
+            if (modal) {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            }
+        }
+
+        // --- Animação de Ferramentas ---
+        document.addEventListener('DOMContentLoaded', () => {
+            const container = document.getElementById('animation-container');
+            if (!container) return;
+
+            const tools = ['🔧', '⚙️', '🔩', '🔨', '🔑'];
+            // Usamos as classes de cor do Tailwind que já definimos
+            const colors = ['text-primary-red', 'text-secondary-green', 'text-gray-400 dark:text-gray-600'];
+
+            function createTool() {
+                const tool = document.createElement('span');
+                
+                tool.innerText = tools[Math.floor(Math.random() * tools.length)];
+                // Adiciona uma das classes de cor aleatoriamente
+                tool.className = colors[Math.floor(Math.random() * colors.length)];
+                
+                // Posição horizontal aleatória
+                tool.style.left = `${Math.random() * 100}vw`;
+                
+                // Duração aleatória (lenta, para ser sutil)
+                const duration = Math.random() * 8 + 10; // Duração entre 10s e 18s
+                tool.style.animationDuration = `${duration}s`;
+                
+                // Tamanho aleatório
+                tool.style.fontSize = `${Math.random() * 1 + 0.5}rem`; // Tamanho entre 0.5rem e 1.5rem
+                
+                // Opacidade aleatória e BEM baixa para ser sutil
+                tool.style.opacity = Math.random() * 0.2 + 0.1; // Opacidade entre 0.1 e 0.3
+                
+                container.appendChild(tool);
+
+                // Remover o elemento após a animação para não sobrecarregar
+                tool.addEventListener('animationend', () => {
+                    tool.remove();
+                });
+            }
+
+            // Iniciar a criação de ferramentas
+            setInterval(createTool, 400); // Cria uma nova ferramenta a cada 400ms
+        });
+        // --- Fim da Animação ---
+    </script>
+
+</body>
+</html>
+
+
